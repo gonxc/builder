@@ -37,7 +37,8 @@ on:
     inputs:
       platform:
         description: Platform
-        required: false
+        required: true
+        type: string
 
 # Cancel a PR's earlier run when a new commit lands on it. Scheduled and
 # dispatched runs are deliberately left alone: they write releases, and a
