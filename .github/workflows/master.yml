@@ -36,7 +36,7 @@ on:
   workflow_dispatch:
     inputs:
       platform:
-        description: Platform
+        description: 'Device name to build'
         required: true
         type: string
 
